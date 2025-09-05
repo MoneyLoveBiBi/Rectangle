@@ -1,6 +1,6 @@
 # Rectangle
 # Name: Bridgett Sanders
-# Course Number: [Enter Your Course Number]
+# Course Number: [CIS 261]
 # Lab Title: Rectangle Class Program
 
 class Rectangle:
